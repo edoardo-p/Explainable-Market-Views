@@ -1,0 +1,56 @@
+_id,name,asset_class,geography,micro_asset_class,micro_geography
+37870,MXJP0RL Index,Equity,Japan,Real Estate,Japan
+34759,NDDUPXJ Index,Equity,Pacific ex Japan,Geographic,Pacific ex Japan
+31955,MXJP0MT Index,Equity,Japan,Materials,Japan
+31954,MXJP0IT Index,Equity,Japan,Information Technology,Japan
+31935,MXJP0CD Index,Equity,Japan,Consumer Discretionary,Japan
+31924,MXJP0CS Index,Equity,Japan,Consumer Staples,Japan
+31889,MXJP0IN Index,Equity,Japan,Industrials,Japan
+31885,MXJP0TC Index,Equity,Japan,Communication Services,Japan
+31878,MXJP0HC Index,Equity,Japan,Health Care,Japan
+31875,MXJP0EN Index,Equity,Japan,Energy,Japan
+31874,MXJP0UT Index,Equity,Japan,Utilities,Japan
+31873,MXJP0FN Index,Equity,Japan,Financials,Japan
+29592,LT09TRUU Index,Fixed Income,USA and Canada,Government Medium,USA
+28482,I12877US Index,Fixed Income,Emerging Markets,Corporate,Emerging Markets
+28480,LET7TREU Index,Fixed Income,Europe,Government Medium,Europe
+28478,LET0TREU Index,Fixed Income,Europe,Government Long,Europe
+28476,LET1TREU Index,Fixed Income,Europe,Government Short,Europe
+27992,BCOMPRTR Index,Commodities,Global,Precious Metals,Global
+27974,NE132981 Index,Equity,Europe,Real Estate,Europe
+27973,M7EU0MT Index,Equity,Europe,Materials,Europe
+27969,BSSUTRUU Index,Fixed Income,Emerging Markets,Government,Emerging Markets
+27238,M7EU0CS Index,Equity,Europe,Consumer Staples,Europe
+27237,M7EU0HC Index,Equity,Europe,Health Care,Europe
+27236,M7EU0FN Index,Equity,Europe,Financials,Europe
+27235,M7EU0EN Index,Equity,Europe,Energy,Europe
+27234,M7EU0UT Index,Equity,Europe,Utilities,Europe
+27233,M7EU0IN Index,Equity,Europe,Industrials,Europe
+27232,M7EU0TC Index,Equity,Europe,Communication Services,Europe
+27231,M7EU0CD Index,Equity,Europe,Consumer Discretionary,Europe
+27230,M7EU0IT Index,Equity,Europe,Information Technology,Europe
+27209,LUTLTRUU Index,Fixed Income,USA and Canada,Government Long,USA
+25148,LUACTRUU Index,Fixed Income,USA and Canada,Corporate Medium,USA
+25146,BCOMTR Index,Commodities,Global,Broad Commodities,Global
+25114,BEHLTREU Index,Fixed Income,Europe,High Yield,Europe
+22271,SP5NTELS Index,Equity,USA and Canada,Communication Services,USA
+22270,SP5NENRS Index,Equity,USA and Canada,Energy,USA
+22269,SP5NMATR Index,Equity,USA and Canada,Materials,USA
+22268,SP5NRLST Index,Equity,USA and Canada,Real Estate,USA
+22267,SP5NUTIL Index,Equity,USA and Canada,Utilities,USA
+22243,LECPTREU Index,Fixed Income,Europe,Corporate Medium,Europe
+22235,BCOMENTR Index,Commodities,Global,Energy (C),Global
+22213,BCOMINTR Index,Commodities,Global,Industrial Metals,Global
+22169,BCOMAGTR Index,Commodities,Global,Agriculture,Global
+22072,MSDEE15N Index,Equity,Europe,Geographic,Europe
+22022,LT01TRUU Index,Fixed Income,USA and Canada,Government Short,USA
+21979,NDUEEGF Index,Equity,Emerging Markets,Geographic,Emerging Markets
+3420,SPTR500N Index,Equity,USA and Canada,Geographic,USA
+498,BCBHTRUU Index,Fixed Income,USA and Canada,High Yield,USA
+490,SP5NINFT Index,Equity,USA and Canada,Information Technology,USA
+489,SP5NINDU Index,Equity,USA and Canada,Industrials,USA
+488,SP5NHLTH Index,Equity,USA and Canada,Health Care,USA
+487,SP5NFINL Index,Equity,USA and Canada,Financials,USA
+486,SP5NCONS Index,Equity,USA and Canada,Consumer Staples,USA
+485,SP5NCOND Index,Equity,USA and Canada,Consumer Discretionary,USA
+464,NKYNTR Index,Equity,Japan,Geographic,Japan

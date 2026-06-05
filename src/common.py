@@ -1,0 +1,5 @@
+NAME = "name"
+MACRO_ASSET_CLASS = "asset_class"
+MACRO_GEOGRAPHY = "geography"
+MICRO_ASSET_CLASS = "micro_asset_class"
+MICRO_GEOGRAPHY = "micro_geography"

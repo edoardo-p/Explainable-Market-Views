@@ -1,0 +1,14 @@
+[project]
+name = "explainable-market-views"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "cvxpy>=1.9.1",
+    "ipykernel>=7.2.0",
+    "matplotlib>=3.10.9",
+    "numpy>=2.4.6",
+    "pandas>=3.0.3",
+    "scipy>=1.17.1",
+    "seaborn>=0.13.2",
+    "shap>=0.52.0",
+]
